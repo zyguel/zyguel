@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Zyguel%20Cabogoy&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Engineer%20%7C%20System%20Architect&descAlignY=58&descSize=18&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Zyguel%20Cabogoy&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20IT%20Operations%20%7C%20Linux%20Tools&descAlignY=58&descSize=18&animation=fadeIn" />
 
 <!-- Typing Animation -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+elegant+systems+from+the+ground+up;From+bare-metal+C+to+cloud+architectures;AI+%2B+Web+%2B+Software+%E2%80%94+All+of+the+above;Turning+complexity+into+clarity" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+elegant+systems+from+the+ground+up;From+bare-metal+C+to+cloud+architectures;Web+%2B+Linux+%2B+AI+%E2%80%94+all+of+the+above;Turning+complexity+into+clarity" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -12,6 +12,7 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=zyguel&color=7c3aed&style=flat-square&label=Profile+Views)](https://github.com/zyguel)
 [![GitHub followers](https://img.shields.io/github/followers/zyguel?style=flat-square&color=7c3aed&labelColor=1e1b4b)](https://github.com/zyguel?tab=followers)
 [![GitHub Stars](https://img.shields.io/github/stars/zyguel?style=flat-square&color=7c3aed&labelColor=1e1b4b)](https://github.com/zyguel)
+[![Portfolio](https://img.shields.io/badge/Portfolio-zyguel.vercel.app-7c3aed?style=flat-square&labelColor=1e1b4b)](https://zyguel.vercel.app)
 
 </div>
 
@@ -21,16 +22,17 @@
 
 ```typescript
 const zyguel = {
-  role       : "Full-Stack Developer & AI Engineer",
+  role       : "Full-Stack Developer & IT Specialist",
   location   : "Cebu City, Philippines 🇵🇭",
-  focus      : ["Web Development", "AI Integrations", "System Architecture"],
-  currentlyOn: ["Cloud-Native Applications", "ML pipelines", "Open Source"],
+  focus      : ["Web Development", "IT Operations", "Linux & System Tools"],
+  currentlyOn: ["Production web apps", "Open-source Linux tools", "AI integrations"],
   philosophy : "Write code that outlives the deadline.",
+  website    : "zyguel.vercel.app",
   contact    : "facebook.com/zyguel.cabs",
 };
 ```
 
-I'm an all-rounder IT professional — I go deep on everything from low-level systems programming in C to deploying scalable cloud architectures and training machine learning models. I care about clean code, thoughtful design, and building software that actually works in production.
+I'm an all-rounder IT professional — I go deep on everything from low-level systems programming in C to deploying scalable web apps and keeping Linux systems running. I'm finishing my BS Information Technology at the University of San Carlos, and I like building small, reliable software that actually works in production.
 
 ---
 
@@ -38,6 +40,10 @@ I'm an all-rounder IT professional — I go deep on everything from low-level sy
 
 | Project | Description | Stack |
 |---|---|---|
+| 🔧 [**nvidia-kernel-prep**](https://github.com/zyguel/nvidia-kernel-prep) | Fedora helper that keeps the NVIDIA driver ready for every installed kernel, with a daily systemd timer and a one-step installer | `Shell` `systemd` `RPM` |
+| 🎟️ [**G-Events**](https://github.com/zyguel/G-Events) | Event management dashboard: registrations, check-in, analytics and certificates ([live](https://g-events-phi.vercel.app)) | `Next.js` `React` `TypeScript` |
+| 🌊 [**Cliwaves**](https://github.com/zyguel/Cliwaves) | Web app built with React, TypeScript and Vite ([live](https://cliwaves.vercel.app)) | `React` `TypeScript` `Vite` |
+| 📝 [**notes-share**](https://github.com/zyguel/notes-share) | Lightweight cross-platform notes app with real-time sync and end-to-end encryption | `Laravel` `PHP` `Blade` |
 | 🧮 [**DSA in C (2024)**](https://github.com/zyguel/DSA-SUMMER-2024) | Comprehensive Data Structures & Algorithms implemented from scratch | `C` |
 | 🔧 [**Windows De-Admin All Apps**](https://github.com/zyguel/Windows-De-Admin-All-apps) | Utility to strip admin requirements from Windows applications | `PowerShell` `Batch` |
 | 🚗 [**Fuel Economy Data Science**](https://github.com/zyguel/Fuel-Economy-DataScience-Project) | End-to-end analysis of 10 years of fuel economy data (2014–2024) | `Python` `Pandas` `Matplotlib` |
@@ -57,9 +63,11 @@ I'm an all-rounder IT professional — I go deep on everything from low-level sy
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
 
 </details>
 
@@ -68,13 +76,16 @@ I'm an all-rounder IT professional — I go deep on everything from low-level sy
 <br/>
 
 ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![NestJS](https://img.shields.io/badge/NestJS-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-%2306B6D4.svg?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
 
@@ -113,7 +124,7 @@ I'm an all-rounder IT professional — I go deep on everything from low-level sy
 </details>
 
 <details>
-<summary><b>☁️ Cloud & DevOps</b></summary>
+<summary><b>☁️ Cloud, Linux & DevOps</b></summary>
 <br/>
 
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
@@ -121,6 +132,10 @@ I'm an all-rounder IT professional — I go deep on everything from low-level sy
 ![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
 ![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+![systemd](https://img.shields.io/badge/systemd-black?style=for-the-badge&logo=systemd&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
 ![Apache](https://img.shields.io/badge/Apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
 
@@ -161,6 +176,8 @@ I'm an all-rounder IT professional — I go deep on everything from low-level sy
 
 <div align="center">
 
+[![Website](https://img.shields.io/badge/Portfolio-zyguel.vercel.app-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://zyguel.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-zyguel-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zyguel)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/zyguel.cabs)
 [![PayPal](https://img.shields.io/badge/Support%20My%20Work-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/zycabs)
 
